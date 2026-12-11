@@ -17,6 +17,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 200 and "\n" not in LINE
     input_dir = os.environ.get("MAKEFUN_INPUT_DIR", "/input")
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     # The task supplies no input files; input_dir is accepted (and ignored)
